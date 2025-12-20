@@ -17,6 +17,13 @@ import { Input } from "../components/ui/input";
 import { Button } from "../components/ui/button";
 import { Alert, AlertDescription, AlertTitle } from "../components/ui/alert";
 
+export function meta() {
+  const appName = import.meta.env.VITE_APP_NAME;
+  return [
+    { title: `${appName} | Login` },
+    { name: "description", content: "Login ke akun Anda" },
+  ];
+}
 const formSchema = z.object({
   email: z
     .string()
